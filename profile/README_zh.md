@@ -1,28 +1,17 @@
-# 灵枢 · MindAxis AI
+<div align="center">
+  <img src="assets/mindforge-logo.png" alt="Mindforge logo" width="220" />
 
-> 本地优先，塑造 AI 心智的桌面工具组。
+  <h1>Mindforge</h1>
 
-[English README](README.md)
+  <p>Mindforge 是一组本地优先的桌面项目，分别探索 AI 角色配置、模型行为微调和本地资料检索。</p>
 
-灵枢致力于构建本地优先的桌面工具，探索 AI 的能力、行为与知识如何协作，同时让数据与控制权始终属于使用者。
-
-## 产品
-
-项目 | 作用
---- | ---
-**炼丹炉 · Alchemy Furnace** | 组合、运行并观察可复用的 AI Skill。
-**百草堂 · The Apothecary** | 准备行为数据集、微调本地模型，并验证模型真正学到了什么。
-**藏经阁 · The Archive** | 以可见来源与引用的方式查阅本地知识。
-
-每个项目都能独立使用；结合起来，它们构成一套本地优先的 AI 心智塑造方法：定义能力、以证据训练能力，并让能力始终能查阅可检查的来源。
-
-## 原则
-
-- **本地优先**：数据、实验与资料默认属于使用者。
-- **证据优先**：行为与回答应当可测试、可追溯。
-- **开放基础**：建立在可检查的工具与模型之上。
-- **审慎的系统**：能力增强也必须带来更清晰的控制与责任。
+  <p><a href="README.md">English</a></p>
+</div>
 
 ---
 
-**MindAxis AI — Local-first tools for shaping AI minds.**
+| Logo | 项目 | 解决什么问题 | 进度 |
+| --- | --- | --- | --- |
+| <img src="assets/alchemy-furnace-logo.png" alt="Alchemy Furnace · 炼丹炉" width="72" /> | [Alchemy Furnace · 炼丹炉](https://github.com/mindaxis-ai/alchemy-furnace) | 用可组合的「金丹」为 AI 角色配置能力、表达方式和行为模式，并在对话中检验效果。 | [桌面版已发布](https://github.com/mindaxis-ai/alchemy-furnace/releases) |
+| <img src="assets/the-apothecary-logo.png" alt="The Apothecary · 百草堂" width="72" /> | [The Apothecary · 百草堂](https://github.com/mindaxis-ai/the-apothecary) | 把示例、纠正和偏好整理成训练数据，用于本地微调，并评估模型行为是否更稳定。 | 规划中 |
+| <img src="assets/the-archive-logo.png" alt="The Archive · 藏经阁" width="72" /> | [The Archive · 藏经阁](https://github.com/mindaxis-ai/the-archive) | 让 AI 检索本地资料，在回答里附上引用和原文片段，方便核对来源。 | 规划中 |
