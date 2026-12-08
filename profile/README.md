@@ -1,9 +1,9 @@
 <div align="center">
-  <img src="assets/mindforge-logo.png" alt="Mindforge logo" width="220" />
+  <img src="assets/mindforge-logo.png" alt="mindaxis-ai logo" width="220" />
 
-  <h1>Mindforge</h1>
+  <h1><a href="https://github.com/mindaxis-ai"><strong>mindaxis-ai</strong></a></h1>
 
-  <p>Mindforge brings together three local-first desktop projects for shaping AI characters, training model behaviour, and consulting local knowledge.</p>
+  <p>mindaxis-ai brings together three local-first desktop projects for shaping AI characters, training model behaviour, and consulting local knowledge.</p>
 
   <p><a href="README_zh.md">中文</a> · <a href="https://mindaxis-ai.pages.dev/">Website</a></p>
 </div>

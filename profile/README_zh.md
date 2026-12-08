@@ -1,9 +1,9 @@
 <div align="center">
-  <img src="assets/mindforge-logo.png" alt="Mindforge logo" width="220" />
+  <img src="assets/mindforge-logo.png" alt="mindaxis-ai logo" width="220" />
 
-  <h1>Mindforge</h1>
+  <h1><a href="https://github.com/mindaxis-ai"><strong>mindaxis-ai</strong></a></h1>
 
-  <p>Mindforge 是一组本地优先的桌面项目，分别探索 AI 角色配置、模型行为微调和本地资料检索。</p>
+  <p>mindaxis-ai 是一组本地优先的桌面项目，分别探索 AI 角色配置、模型行为微调和本地资料检索。</p>
 
   <p><a href="README.md">English</a> · <a href="https://mindaxis-ai.pages.dev/">官网</a></p>
 </div>
